@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Daniel 👋
 
-<!--
-**danielgottbehuet/danielgottbehuet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer · Founder · AI Student – I build automations and experiment a lot with generative AI.
 
-Here are some ideas to get you started:
+**Currently**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 CEO of **G+L Smart Solutions UG**: Business Automation & AI Solutions
+- 🛠 Software Engineer at **Deutsche Telekom Technik**
+- 🎓 B.Sc. **Applied AI** at FOM University of Applied Sciences
+
+**Stack**
+
+<img src="https://skillicons.dev/icons?i=docker,nodejs,vue,py,php,postgres&theme=dark" />
