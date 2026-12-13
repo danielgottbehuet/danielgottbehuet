@@ -5,7 +5,7 @@ Software Engineer · Founder · AI Student – I build automations and experimen
 **Currently**
 
 - 🛠 Software Engineer at **Deutsche Telekom Technik**
-- 💼 CEO of **G+L Smart Solutions UG**: Business Automation & AI Solutions
+- 💼 CEO of **G+L Smart Solutions UG**
 - 🎓 B.Sc. **Applied AI** at FOM University of Applied Sciences
 
 **Stack**
